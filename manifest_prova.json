@@ -1,0 +1,9 @@
+{
+ "versione": "0.18.1-test",
+ "nativoMin": 23,
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.18.1-test/web-0.18.1-test.zip",
+ "sha256": "75e2c68e0986ffc0c1802cbe9197be13e105ec873f6227e3e5ae465b326f0d00",
+ "note": "Solo app di prova: Cerca, nomi italiani delle aperture, niente voce del telefono, Coordinate senza zoom, Analisi sui telefoni piccoli",
+ "data": "2026-12-01 21:41",
+ "firma": "Pga8Vr4eqhK1sUtXR6cx/cbNEX17LE/W/CwU4q2EaSPcxL8AaJzxt0+J84Ku4f/9rzxsrHIlx4J/bGLiTGi6gA=="
+}
