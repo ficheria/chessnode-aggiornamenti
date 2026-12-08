@@ -1,9 +1,9 @@
 {
- "versione": "0.21.2-test",
+ "versione": "0.21.3-test",
  "nativoMin": 26,
- "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.2-test/web-0.21.2-test.zip",
- "sha256": "5e0ebe67a07ae0ab4dd8f59d1b70c4cd294ac53c80b98d7404f590c55b8096ed",
- "note": "Solo app di prova: Scouting con la scheda Partite; Aperture con menu dei passi e albero delle varianti; Finali a schermo intero sul tablet; Finali «Analizza posizione» e ritorno dall'Analisi (niente voce ripetuta, Aperture allo stesso passo)",
- "data": "2026-12-07 18:28",
- "firma": "3LXWmgFIlnvVeWnZWcXtxtbJvNDyaKnhNcs0HeVPw2Mml6Uh+rKyFVjqJOEB1d5bcNCC3RHCWKruOXD1RSSqfQ=="
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.3-test/web-0.21.3-test.zip",
+ "sha256": "17e2cd2d0245e6df276cfb43228b5b7397f1b1419b5558ee6a892eaa00888094",
+ "note": "Solo app di prova: MindPlay rivisto (tolti Salta il cavallo, Cattura i bersagli, Giro del cavallo; Caccia ai pedoni più veloce e senza blocchi; nuovo Chess Pursuit col Re e joystick; Finali di pedoni fino al matto); barra «Scarica» delle voci con i MB; negli esercizi tolto il pulsante «Altre» che apriva il menù vecchio; Revisione più parlata: commento per fase, racconto nel fumetto iniziale, grafico sfumato Nero/Bianco visibile subito a fine analisi",
+ "data": "2026-12-08 18:27",
+ "firma": "uBo2Ivvg1/tWif7dKXvQo9BsnOce0yfaIv2EjDGtf1Nrk7odrSVvMauJSHikpymudU0Ar0/zkMT8dvgOZybf6w=="
 }
