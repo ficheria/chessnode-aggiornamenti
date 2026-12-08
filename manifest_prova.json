@@ -1,9 +1,9 @@
 {
- "versione": "0.21.1-test",
+ "versione": "0.21.2-test",
  "nativoMin": 26,
- "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.1-test/web-0.21.1-test.zip",
- "sha256": "9a8fd739e44ada59f107705f72e9ac66cdb54c0d22c5069e9a62f1b627651f71",
- "note": "Solo app di prova: precisione cnp-7 e regola r15; riepilogo Aree e commento; livello per area; foto dei giocatori Chess.com; barra voce all'apertura di Puzzle e Finali",
- "data": "2026-12-06 18:51",
- "firma": "SCyedSnLdD+oXYubzWDU6ju7ooTP1juk4oB1/s64Oz2zz6J+obJrd5iBqdjZFyeZL4lzBL89jLJhMAVsQCnhHQ=="
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.2-test/web-0.21.2-test.zip",
+ "sha256": "5e0ebe67a07ae0ab4dd8f59d1b70c4cd294ac53c80b98d7404f590c55b8096ed",
+ "note": "Solo app di prova: Scouting con la scheda Partite; Aperture con menu dei passi e albero delle varianti; Finali a schermo intero sul tablet; Finali «Analizza posizione» e ritorno dall'Analisi (niente voce ripetuta, Aperture allo stesso passo)",
+ "data": "2026-12-07 18:28",
+ "firma": "3LXWmgFIlnvVeWnZWcXtxtbJvNDyaKnhNcs0HeVPw2Mml6Uh+rKyFVjqJOEB1d5bcNCC3RHCWKruOXD1RSSqfQ=="
 }
