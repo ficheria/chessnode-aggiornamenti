@@ -1,9 +1,9 @@
 {
- "versione": "0.21.3-test",
+ "versione": "0.21.4-test",
  "nativoMin": 26,
- "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.3-test/web-0.21.3-test.zip",
- "sha256": "17e2cd2d0245e6df276cfb43228b5b7397f1b1419b5558ee6a892eaa00888094",
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.4-test/web-0.21.4-test.zip",
+ "sha256": "4bd25b4e312396b7244560d6b95d4a6ad50fbac43dcce4ba2744bed88775942e",
  "note": "Solo app di prova: MindPlay rivisto (tolti Salta il cavallo, Cattura i bersagli, Giro del cavallo; Caccia ai pedoni più veloce e senza blocchi; nuovo Chess Pursuit col Re e joystick; Finali di pedoni fino al matto); barra «Scarica» delle voci con i MB; negli esercizi tolto il pulsante «Altre» che apriva il menù vecchio; Revisione più parlata: commento per fase, racconto nel fumetto iniziale, grafico sfumato Nero/Bianco visibile subito a fine analisi",
- "data": "2026-12-08 18:27",
- "firma": "uBo2Ivvg1/tWif7dKXvQo9BsnOce0yfaIv2EjDGtf1Nrk7odrSVvMauJSHikpymudU0Ar0/zkMT8dvgOZybf6w=="
+ "data": "2026-12-08 19:39",
+ "firma": "gmwMMgiav1KS66II/EjG+ljVFmvIrvKb1KP7drUYP/dnRFQkrKhALgevPuHR+eqopaRFZxy8oQXkUSvyt3HPFA=="
 }
