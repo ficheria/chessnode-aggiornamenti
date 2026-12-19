@@ -1,9 +1,9 @@
 {
- "versione": "0.21.6-test",
+ "versione": "0.21.7-test",
  "nativoMin": 26,
- "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.6-test/web-0.21.6-test.zip",
- "sha256": "420889519f31340f55f34421e62ea30ce860fedcd7f33e82d258b3ad2da2e951",
- "note": "Solo app di prova: bot con l'orologio (mosse facili veloci, difficili più lente); grafici nel tempo con l'anno sui periodi lunghi, traguardi e tocco sul grafico del rating; meno scatti con archivi grandi; «Partite più vecchie» per le tue partite e per lo Scouting (6 mesi / 1 anno / Tutto); Scouting con muro a 20 partite, «Livello di oggi» e affidabilità; precisione stile Chess.com; fluidità avatar e bot, premove",
- "data": "2026-12-17 07:41",
- "firma": "pp5yZQydlUjjeaOhjk4k67L/kjtsp67DHeqedCOYIgls5f57AmbIwlsHISc4xodeovg+3XimbLaPi9zqt7IReA=="
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.7-test/web-0.21.7-test.zip",
+ "sha256": "c23ff5644e03336f8638d784d63ec5b99dcbb5892b6136106e779451af9f683a",
+ "note": "Solo app di prova: spazio partite nelle Impostazioni (Libera spazio); avvio più fluido, ricordo pagine e «Ferma» Revisione; Scouting riprendi attese ed elimina durante raccolta; Controllo della partita in Revisione (anche PGN incollati)",
+ "data": "2026-12-19 18:58",
+ "firma": "RbDdtVf8UGA35TK3/Rzr/YPlpwQTFgaia6bYVuvb7fnetiZZxZBX4cYSXeTXKWXF/VvwkUKWgtSU3wyWHL5PMg=="
 }
