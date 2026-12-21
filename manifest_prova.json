@@ -1,9 +1,9 @@
 {
- "versione": "0.21.7-test",
- "nativoMin": 26,
- "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.7-test/web-0.21.7-test.zip",
- "sha256": "c23ff5644e03336f8638d784d63ec5b99dcbb5892b6136106e779451af9f683a",
- "note": "Solo app di prova: spazio partite nelle Impostazioni (Libera spazio); avvio più fluido, ricordo pagine e «Ferma» Revisione; Scouting riprendi attese ed elimina durante raccolta; Controllo della partita in Revisione (anche PGN incollati)",
- "data": "2026-12-19 18:58",
- "firma": "RbDdtVf8UGA35TK3/Rzr/YPlpwQTFgaia6bYVuvb7fnetiZZxZBX4cYSXeTXKWXF/VvwkUKWgtSU3wyWHL5PMg=="
+ "versione": "0.21.10-test",
+ "nativoMin": 29,
+ "url": "https://github.com/ficheria/chessnode-aggiornamenti/releases/download/0.21.10-test/web-0.21.10-test.zip",
+ "sha256": "6a1ee655693b22781b5c96dedd28a52efef3f6a9812f803185d99b380c4336b5",
+ "note": "Solo app di prova: trascinamento pezzi (Aperture, Finali, Matto in 1, Finali di pedoni), teoria di Strategia (Le colonne aperte) e fix messaggi eliminazione account",
+ "data": "2026-12-21 17:53",
+ "firma": "21Pw7NUX+rMmH3hh/jEWK0b/+eXkcxZ+jKQ2QMWraPolZggRbnOrkl/tApb+9rWmzFKLdiqNkQVkb7C9Y5tuWQ=="
 }
